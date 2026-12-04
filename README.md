@@ -2,6 +2,10 @@
 
 Nova AI is a Python-based intelligent personal assistant designed to help users manage daily tasks, save personal notes, and interact with an AI chatbot.
 
+## 🌐 Live Demo
+
+**Try Nova AI here:** https://nova-ai-j7ey.onrender.com
+
 ## ✨ Features
 
 - AI Chatbot powered by Google Gemini API
